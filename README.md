@@ -1,4 +1,3 @@
-(https://github.com/user-attachments/files/36290356/README.1.md)
 <!-- Cabecera animada -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:0e9aa7&height=190&section=header&text=Ernesto%20Llanos&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=QA%20Automation%20%C2%B7%20Analista%20Funcional%20%C2%B7%20IT&descAlignY=58&descSize=18" alt="Ernesto Llanos" />
